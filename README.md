@@ -2,7 +2,7 @@
 
 A full-stack MERN application for organizing personal tasks. Users can create, view, edit, delete, search and filter tasks, update task status, set priorities and due dates, and view a summary dashboard.
 
-> Assessment note: This repository includes the application source and setup documentation. Before submission, run it locally, complete the verification checklist, add your own screenshots, and complete the remaining genuine Code0 activity records. Do not claim tests or Code0 activities that you have not actually performed.
+> Assessment note: This repository contains the Smart Task Manager MERN application source code, setup instructions, validation tests, and documentation of four Code0 activities. MongoDB connectivity and complete end-to-end application testing remain to be verified.
 
 ## Features
 
@@ -187,11 +187,7 @@ Complete this checklist on your own machine before submission:
 
 Add screenshots captured from your own running application before submission. Suggested files:
 
-- `docs/screenshots/dashboard.png`
-- `docs/screenshots/create-task.png`
-- `docs/screenshots/filtered-tasks.png`
-
-Do not use mock screenshots as proof of a working application. If you record a demo, add its public link here.
+Screenshots and a live demo are not included in this submission. The application source code and setup instructions are provided in this repository.
 
 ## Code0 Activities
 
@@ -235,4 +231,6 @@ Code0 was used to support code understanding, code review and debugging. The gen
 
 ## Author
 
-Add your name and any required course or assessment details here before publishing.
+Nandini T
+B.Tech – Computer Science and Engineering
+GITAM University, Bengaluru
