@@ -193,34 +193,39 @@ Add screenshots captured from your own running application before submission. Su
 
 Do not use mock screenshots as proof of a working application. If you record a demo, add its public link here.
 
-## Code0 AI-assisted development record
+## Code0 Activities
 
-The assessment asks for 3–5 real Code0 activities. Only the activity actually completed so far is recorded below. Add further entries after performing the activity in the Code0 VS Code extension and independently checking its result. Do not present planned activities as completed.
+Code0 was used as an AI development assistant during the development and review of this Smart Task Manager application.
 
-### Activity 1 — Initial backend code review (completed)
+### Activity 1 – Initial Backend Code Review
+- **Files reviewed:** `server.js`
+- **Code0 contribution:** Explained the Express server, middleware, health-check route and identified missing backend functionality.
+- **Independent verification:** Checked that the backend health endpoint responded when the server was running.
+- **Outcome:** Identified the backend features needed for the application.
 
-- **What Code0 helped with:** Reviewed the initial `server.js`, explained Express setup, middleware, the health-check route and port configuration, and identified missing database connection, CRUD routes, validation and error handling.
-- **What I independently verified:** Started the backend and opened the local health-check URL to verify the response.
-- **Outcome:** Identified the backend features needed for the task manager.
+### Activity 2 – MongoDB Task Model Review
+- **Files reviewed:** `backend/src/models/Task.js`
+- **Code0 contribution:** Explained the task schema, field types, validation rules, default values and timestamps.
+- **Independent verification:** Compared the explanation with the actual Task model implementation.
+- **Outcome:** Improved understanding of how task data is structured and validated.
 
-### Additional activity records — complete after actual Code0 use
+### Activity 3 – Backend CRUD API Review
+- **Files reviewed:** Task controller, routes, validation utility and error-handling middleware.
+- **Code0 contribution:** Explained task creation, retrieval, updating, deletion, filtering and error handling.
+- **Independent verification:** Reviewed the corresponding backend source files.
+- **Outcome:** Improved understanding of the REST API and backend request flow.
 
-For each real activity, record:
+### Activity 4 – Frontend and Backend Integration Review
+- **Files reviewed:** `frontend/src/App.jsx`, `frontend/src/api.js`, `frontend/src/main.jsx`
+- **Code0 contribution:** Explained React state management, API communication, task operations, search, filters, loading states and error handling.
+- **Independent verification:** Checked the actual `App.jsx` implementation, including `loadTasks`, `handleDelete`, `editingId`, `loading` and `saving`.
+- **Outcome:** Identified improvements such as global task statistics, request cancellation and individual action loading states.
 
-- **Activity/task:** What you asked Code0 to help with.
-- **Code0 assistance:** What it suggested or changed.
-- **Independent verification:** What you personally ran, inspected or tested.
-- **Outcome:** What worked, what you changed, and any remaining issue.
+### AI Usage and Independent Verification
 
-Suggested areas to investigate (these are ideas, not completed activities): Mongoose model and CRUD route review; frontend-to-API integration; validation/error-handling review; test-case review. Only add them after doing them.
+Code0 was used to support code understanding, code review and debugging. The generated explanations were compared with the actual project files. Testing was performed separately where possible.
 
-## Known limitations
-
-- No user authentication or multi-user access control.
-- No pagination; the list endpoint currently returns all matching tasks.
-- No automated end-to-end browser tests.
-- No hosted production deployment is included.
-- The application requires a reachable MongoDB instance; the API intentionally exits with a clear startup error if database configuration or connectivity is missing.
+**Known limitation:** MongoDB Atlas connectivity and complete end-to-end application testing remain to be verified.
 
 ## Security notes
 
